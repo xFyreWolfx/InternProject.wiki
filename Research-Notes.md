@@ -1,0 +1,119 @@
+Internationally - how are they handling insurance 
+
+Germany: 
+
+software is programmed to hurt the least amount of people (priority over animals & property) 
+
+issues with one person in car vs one outside -- who is killed vs saved 
+
+black box in car 
+
+if vehicle driving within legal limits, then it will be the manufacturer's fault 
+
+^ advanced and autonomous the car, ^ responsible manufacturer is legally 
+
+ 
+
+ 
+
+ 
+
+Lost Policy Revenues 
+
+some money is saved from having to pay for fewer claims 
+
+autonomous cars will be safer than human-driven cars so policies will be cheaper 
+
+money saved from claims < money lost from cheaper policies 
+
+ 
+
+Potential Opportunities 
+
+Cyber security 
+
+vehicle theft 
+
+'ransomware' (holding vehicle hostage, rendering it unusable if payments are not made on time) 
+
+hijacking / hacking into vehicles for remote control 
+
+identity theft & misuse of personal information 
+
+cars will be connected to personal information and will most likely have phone Bluetooth access 
+
+Product liability insurance 
+
+policies to cover potential manufacturer issues  
+
+Software: full memory, algorithm failure, bugs, Wi-Fi issues, communication failure 
+
+Hardware: sensor failure, camera issues, circuit failure, radar 
+
+Insuring against infrastructure problems 
+
+biggest policies payers will be manufacturers -- shift focus from individuals to manufacturer companies  
+
+ 
+
+Making the First Move 
+
+Working in partnership with manufacturers  
+
+Getting there first will allow a relationship to be secured with the manufacturer 
+
+Manufacturers will most likely offer packages to buying customers (car with insurance). 
+
+This insurance will be specialized for the autonomous car taking care of liability / responsibility issues 
+
+Pre prepared plan of Progressive with the manufacturers will make it easy sales as the insurance come with the autonomous vehicle  
+
+Jumpstart on new project modeling 
+
+Organizing and figuring out policies and packages 
+
+Creating new distribution channels 
+
+ 
+
+Autonomous cars affecting insurance & international impact links 6/6/2018: 
+
+https://www.accenture.com/t20170530T040532__w__/pl-en/_acnmedia/PDF-53/Accenture-Autonomous_Vehicles.pdf 
+
+https://www.heuking.de/en/news-events/articles/self-driving-cars-2018-will-bring-changes-to-the-german-automotive-and-insurance-industries.html 
+
+https://www.insurancejournal.com/news/international/2017/08/25/462376.htm 
+
+https://hbr.org/2017/12/driverless-cars-will-change-auto-insurance-heres-how-insurers-can-adapt 
+
+https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/812115 
+
+ 
+
+Studies & statistics links 6/16/2018: 
+
+https://hcai.mit.edu/avt/ 
+
+https://deepdrive.berkeley.edu/ 
+
+https://www.fastcompany.com/3055356/the-first-study-of-self-driving-car-crash-rates-suggests-they-are-safer 
+
+https://www.usatoday.com/story/money/cars/2015/10/31/study-self-driving-cars-accidents/74946614/ 
+
+https://www.vtti.vt.edu/featured/?p=422 
+
+https://www.youtube.com/watch?v=-6INDaLcuJY&list=PLrAXtmErZgOeiKm4sgNOknGvNjby9efdf 
+
+http://deepdriving.cs.princeton.edu/ 
+
+https://www.vtti.vt.edu/PDFs/Automated%20Vehicle%20Crash%20Rate%20Comparison%20Using%20Naturalistic%20Data_Final%20Report_20160107.pdf 
+
+https://catalog.data.gov/dataset/autonomous-vehicle-survey-of-bicyclists-and-pedestrians-in-pittsburgh-2017 
+
+ 
+
+ 
+
+ 
+
+ 
