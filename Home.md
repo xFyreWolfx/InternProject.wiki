@@ -12,13 +12,13 @@
 
 ## Software Reviews
 
-AirSim Results:
+AirSim Review:
 - Ran glitchy on mac laptops
 - Very little documentation on this software
 - There were no pre-built autonomous scripts to test
 - No open source code with autonomous scripts
 
-Carla Results:
+Carla Review:
 - Ran better than AirSim but it was a super small map
 - Did not run optimally
 - Very little documentation on this software
@@ -26,7 +26,7 @@ Carla Results:
     - Resulted in no sensor data to download
 - No open source code with autonomous scripts
 
-Udacity Results:
+Udacity Review:
 - There was a bunch more documentation on this software
 - A decent amount of open source autonomous scripts found on the internet
 - All the ones we have researched so far have files to test data and to drive the car
