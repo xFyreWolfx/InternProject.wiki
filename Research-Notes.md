@@ -155,3 +155,4 @@ traffic congestion wastes time and production
 No stoplights, no speed limits, no driving lanes, no stop signs, no street signs, no garages in houses, your children may never know how to drive and may never even own a car bc you could order one as needed, no parking lots, etc.
 
 https://waymo.com/tech/
+https://www.youtube.com/watch?v=LSX3qdy0dFg
