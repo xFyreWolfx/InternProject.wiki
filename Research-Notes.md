@@ -157,3 +157,5 @@ No stoplights, no speed limits, no driving lanes, no stop signs, no street signs
 https://waymo.com/tech/
 
 https://www.youtube.com/watch?v=LSX3qdy0dFg
+
+Udacity how to simulate Self-Driving Car: https://www.youtube.com/watch?v=EaY5QiZwSP4
