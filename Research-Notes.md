@@ -1,4 +1,4 @@
-Internationally - how are they handling insurance 
+Internationally - how are they handling insurance (which countries are ahead) 
 
 Germany: 
 
@@ -14,9 +14,31 @@ if vehicle driving within legal limits, then it will be the manufacturer's fault
 
  
 
+What is going to happen 
+
+fewer accidents doesn't mean drop policies --> b/c each accident costs more 
+
+what point do the repair costs increase for industry vs decrease 
+
+ 
+
+Background & Culture with Autonomous Vehicles 
+
+Millenials use uber & lyft 
+
+next generations wont know how to drive 
+
+housing market changes bc lack of garages 
+
+UPS & FedEx cutting delivery cars 
+
+lack of parking lots, signs, traffic lights 
+
  
 
  
+
+What happens if we don't change 
 
 Lost Policy Revenues 
 
@@ -56,7 +78,7 @@ biggest policies payers will be manufacturers -- shift focus from individuals to
 
  
 
-Making the First Move 
+Next Steps for Progressive 
 
 Working in partnership with manufacturers  
 
@@ -112,8 +134,18 @@ https://catalog.data.gov/dataset/autonomous-vehicle-survey-of-bicyclists-and-ped
 
  
 
- 
+Podcasts: 
 
- 
+https://www.infrastructureusa.org/podcast-planning-autonomous-future-episode-1/ 
 
- 
+Tunneling: tesla bringing underground roads to avoid traffic, tracks underneath the city carry the cars with no speed limit 
+
+shrinking diameter of roads to fit more cars in due to reduced accidents so you don't need the extra room 
+
+More driving will occur, traffic will get worse when you reach the point that cars are cheaper --> buses and trains will alternate to cars = more traffic congestion => tunneling 
+
+https://www.youtube.com/watch?v=OlLFK8oSNEM 
+
+Cool statistic: in US 29.6 billion hours commuting in 2014 --> in same amount of time the Egyptians could've built 26 pyramids of Giza. 
+
+traffic congestion wastes time and production 
