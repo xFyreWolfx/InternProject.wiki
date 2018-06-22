@@ -152,4 +152,4 @@ Cool statistic: in US 29.6 billion hours commuting in 2014 --> in same amount of
 
 traffic congestion wastes time and production 
 
-No stoplights, no speed limits, no driving lanes, no stop signs, no street signs, no garages in houses, your children may never know how to drive and may never even own a car bc you could order one as needed.
+No stoplights, no speed limits, no driving lanes, no stop signs, no street signs, no garages in houses, your children may never know how to drive and may never even own a car bc you could order one as needed, no parking lots, etc.
