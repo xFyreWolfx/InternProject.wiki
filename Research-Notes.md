@@ -138,7 +138,7 @@ Podcasts:
 
 https://www.infrastructureusa.org/podcast-planning-autonomous-future-episode-1/ 
 
-Having an AV as the "crash car" that goes behind a striping machine, so no one gets hurt as they get crashed into
+Having an AV as the "crash car" that goes behind a striping/roadwork/emergency vehicle, so no one gets hurt aif they get crashed into
 
 Tunneling: tesla bringing underground roads to avoid traffic, tracks underneath the city carry the cars with no speed limit 
 
@@ -151,3 +151,5 @@ https://www.youtube.com/watch?v=OlLFK8oSNEM
 Cool statistic: in US 29.6 billion hours commuting in 2014 --> in same amount of time the Egyptians could've built 26 pyramids of Giza. 
 
 traffic congestion wastes time and production 
+
+No stoplights, no speed limits, no driving lanes, no stop signs, no street signs, no garages in houses, your children may never know how to drive
