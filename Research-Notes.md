@@ -138,6 +138,8 @@ Podcasts:
 
 https://www.infrastructureusa.org/podcast-planning-autonomous-future-episode-1/ 
 
+Having an AV as the "crash car" that goes behind a striping machine, so no one gets hurt as they get crashed into
+
 Tunneling: tesla bringing underground roads to avoid traffic, tracks underneath the city carry the cars with no speed limit 
 
 shrinking diameter of roads to fit more cars in due to reduced accidents so you don't need the extra room 
