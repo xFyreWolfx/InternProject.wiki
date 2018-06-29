@@ -12,6 +12,9 @@ if vehicle driving within legal limits, then it will be the manufacturer's fault
 
 ^ advanced and autonomous the car, ^ responsible manufacturer is legally 
 
+Statistics
+1.3 million people die every year --> 3400 deaths a day --> 2.5 people die every minute
+
  
 
 What is going to happen 
