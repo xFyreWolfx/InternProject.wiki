@@ -13,8 +13,14 @@ if vehicle driving within legal limits, then it will be the manufacturer's fault
 ^ advanced and autonomous the car, ^ responsible manufacturer is legally 
 
 **Statistics**
-1.3 million people die every year --> 3400 deaths a day --> 2.5 people die every minute
 
+-1.3 million people die every year --> 3400 deaths a day --> 2.5 people die every minute
+
+-Ages 8-24 most likely way to die is in a car
+
+-94% of crashes are due to driver error, 41% b/c of decision error & not paying attention
+
+-Software won't make the wrong decision or get distracted --> safer roads --> shift of insurance
  
 
 **What is going to happen** 
