@@ -81,7 +81,7 @@ biggest policies payers will be manufacturers -- shift focus from individuals to
 
  
 
-**Next Steps for Progressive **
+**Next Steps for Progressive**
 
 Working in partnership with manufacturers  
 
