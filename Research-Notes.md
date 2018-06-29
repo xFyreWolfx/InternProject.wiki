@@ -1,4 +1,4 @@
-Internationally - how are they handling insurance (which countries are ahead) 
+**Internationally - how are they handling insurance (which countries are ahead)** 
 
 Germany: 
 
@@ -12,12 +12,12 @@ if vehicle driving within legal limits, then it will be the manufacturer's fault
 
 ^ advanced and autonomous the car, ^ responsible manufacturer is legally 
 
-Statistics
+**Statistics**
 1.3 million people die every year --> 3400 deaths a day --> 2.5 people die every minute
 
  
 
-What is going to happen 
+**What is going to happen** 
 
 fewer accidents doesn't mean drop policies --> b/c each accident costs more 
 
@@ -25,7 +25,7 @@ what point do the repair costs increase for industry vs decrease
 
  
 
-Background & Culture with Autonomous Vehicles 
+**Background & Culture with Autonomous Vehicles **
 
 Millenials use uber & lyft 
 
@@ -41,7 +41,7 @@ lack of parking lots, signs, traffic lights
 
  
 
-What happens if we don't change 
+**What happens if we don't change** 
 
 Lost Policy Revenues 
 
@@ -53,7 +53,7 @@ money saved from claims < money lost from cheaper policies
 
  
 
-Potential Opportunities 
+**Potential Opportunities** 
 
 Cyber security 
 
@@ -81,7 +81,7 @@ biggest policies payers will be manufacturers -- shift focus from individuals to
 
  
 
-Next Steps for Progressive 
+**Next Steps for Progressive **
 
 Working in partnership with manufacturers  
 
