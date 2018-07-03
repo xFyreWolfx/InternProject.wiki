@@ -168,3 +168,5 @@ https://waymo.com/tech/
 https://www.youtube.com/watch?v=LSX3qdy0dFg
 
 Udacity how to simulate Self-Driving Car: https://www.youtube.com/watch?v=EaY5QiZwSP4
+
+http://asirt.org/Initiatives/Informing-Road-Users/Road-Safety-Facts/Road-Crash-Statistics
