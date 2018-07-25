@@ -170,3 +170,13 @@ https://www.youtube.com/watch?v=LSX3qdy0dFg
 Udacity how to simulate Self-Driving Car: https://www.youtube.com/watch?v=EaY5QiZwSP4
 
 http://asirt.org/Initiatives/Informing-Road-Users/Road-Safety-Facts/Road-Crash-Statistics
+
+Questions that could be asked-
+
+https://hbr.org/2017/12/driverless-cars-will-change-auto-insurance-heres-how-insurers-can-adapt
+
+https://www.relationinsurance.com/property-casualty/self-driving-vehicles-whos-behind-the-wheel-two-ways-autonomous-vehicles-are-impacting-auto-insurance-driver-liability/
+
+https://www.npr.org/sections/alltechconsidered/2017/04/03/522222975/self-driving-cars-raise-questions-about-who-carries-insurance
+
+https://www.insurancejournal.com/news/national/2017/11/21/471938.htm
