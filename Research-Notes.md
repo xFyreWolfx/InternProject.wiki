@@ -180,3 +180,11 @@ https://www.relationinsurance.com/property-casualty/self-driving-vehicles-whos-b
 https://www.npr.org/sections/alltechconsidered/2017/04/03/522222975/self-driving-cars-raise-questions-about-who-carries-insurance
 
 https://www.insurancejournal.com/news/national/2017/11/21/471938.htm
+
+https://www.techemergence.com/self-driving-car-timeline-themselves-top-11-automakers/
+
+https://www.economist.com/special-report/2018/03/01/self-driving-cars-will-profoundly-change-the-way-people-live
+
+https://www.trucks.com/2017/06/29/commercial-consumer-self-driving-technology-first/
+
+https://www.citylab.com/life/2017/01/the-future-of-autonomous-vehicles-is-shared/512417/
